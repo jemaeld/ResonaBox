@@ -18,6 +18,7 @@ guitarra y otros efectos en C++ con el SDK de Creator Lab.
 | Módulo | Estado | Descripción |
 | --- | --- | --- |
 | [`trance-saw-lead`](modules/trance-saw-lead/) | 0.1.0, probado en PC | Lead de sierras estilo trance/ATB: YIN, scoop, glide, filtro con envolvente, delay |
+| [`trance-pluck`](modules/trance-pluck/) | 0.1.0, probado en PC | Pluck resonante estilo Faithless: cada púa dispara una nota con filtro que se cierra, delay |
 
 Ideas siguientes: flauta (seno/triángulo + soplido + vibrato), pad (granular/freeze), lead con supersaw.
 

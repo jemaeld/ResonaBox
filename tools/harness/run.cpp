@@ -8,6 +8,7 @@
 #include <cstring>
 #include <vector>
 #include "dsp.h"
+#include PROBE
 
 static std::vector<float> read_wav(const char *path) {
     std::vector<float> v; FILE *f = fopen(path, "rb"); if (!f) { perror(path); exit(1); }
@@ -76,12 +77,12 @@ int main(int argc, char **argv) {
         dsp_process(d, &in[i], &out[i], n);
         if ((i / 64) % 37 == 0) {
             float hz = d.last_period_16k > 0 ? 16000.f / d.last_period_16k : 0;
-            float synth = d.note_on ? exp2f(d.pitch_l2) : 0;
-            if (hz > 0 || d.note_on) {
+            float synth = synth_hz(d);
+            if (hz > 0 || synth_amp(d) > 0.01f) {
                 int m = hz > 0 ? (int)lrintf(69 + 12 * log2f(hz / 440)) : 0;
                 static const char *nm[] = {"C","C#","D","D#","E","F","F#","G","G#","A","A#","B"};
                 printf("t=%5.2fs  guitar %7.1f Hz %-3s%d  synth %7.1f Hz  amp %.2f\n", i / 48000.0, hz,
-                       m ? nm[m % 12] : "-", m ? m / 12 - 1 : 0, synth, d.amp);
+                       m ? nm[m % 12] : "-", m ? m / 12 - 1 : 0, synth, synth_amp(d));
             }
         }
     }

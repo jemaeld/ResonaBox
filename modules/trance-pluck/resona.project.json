@@ -1,0 +1,12 @@
+{
+  "name": "Trance Pluck",
+  "id": "org.jemaeld.trance-pluck",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Every picked guitar note fires a resonant trance synth pluck: saw/square, snappy filter envelope and delay",
+  "sources": [
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}
