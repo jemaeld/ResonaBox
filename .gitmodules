@@ -1,0 +1,21 @@
+[submodule "reference/Resona-ITG-Drop"]
+	path = reference/Resona-ITG-Drop
+	url = https://github.com/isamutheguitar/Resona-ITG-Drop.git
+[submodule "reference/Resona-ITG-Feedbacker"]
+	path = reference/Resona-ITG-Feedbacker
+	url = https://github.com/isamutheguitar/Resona-ITG-Feedbacker.git
+[submodule "reference/Resona-ITG-Whammy"]
+	path = reference/Resona-ITG-Whammy
+	url = https://github.com/isamutheguitar/Resona-ITG-Whammy.git
+[submodule "reference/Resona-ITG-Strobo-Tuner"]
+	path = reference/Resona-ITG-Strobo-Tuner
+	url = https://github.com/isamutheguitar/Resona-ITG-Strobo-Tuner.git
+[submodule "reference/Resona-ITG-Harmonizer"]
+	path = reference/Resona-ITG-Harmonizer
+	url = https://github.com/isamutheguitar/Resona-ITG-Harmonizer.git
+[submodule "reference/Resona-ITG-Chaos-Freeze"]
+	path = reference/Resona-ITG-Chaos-Freeze
+	url = https://github.com/isamutheguitar/Resona-ITG-Chaos-Freeze.git
+[submodule "reference/Resona-ITG-Aurora-Delay"]
+	path = reference/Resona-ITG-Aurora-Delay
+	url = https://github.com/isamutheguitar/Resona-ITG-Aurora-Delay.git

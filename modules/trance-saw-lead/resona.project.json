@@ -1,0 +1,12 @@
+{
+  "name": "Trance Saw Lead",
+  "id": "org.jemaeld.trance-saw-lead",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Guitar-played monophonic trance saw lead (ATB style): 3 detuned saws, scoop, glide, filter envelope and delay",
+  "sources": [
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}
